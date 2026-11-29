@@ -89,8 +89,11 @@ if (input) {
     if (+input.value === base) url.searchParams.delete("yield");
     else url.searchParams.set("yield", input.value);
     history.replaceState(null, "", url);
+    try { url.searchParams.has("yield") ? localStorage.setItem(YIELD, input.value) : localStorage.removeItem(YIELD); } catch {}
   };
-  const initial = new URLSearchParams(location.search).get("yield");
+  const YIELD = `yield:${location.pathname}`;
+  let initial = new URLSearchParams(location.search).get("yield");
+  try { initial ??= localStorage.getItem(YIELD); } catch {}
   if (initial) input.value = initial;
   input.addEventListener("input", scale);
   scale();
