@@ -8,10 +8,10 @@ group: Thai
 Isan street food: pork neck roasted until smoky outside and soft inside. Pork neck has both lean meat and fat. Pork jowl, shoulder, or belly work too. Serve it with sticky rice (khao niao, ข้าวเหนียว), nam jim jaew (น้ำจิ้มแจ่ว), and raw vegetables.
 
 1. [−1:05] **Mix the marinade.** Stir everything together in a large bowl. Nart uses a full tablespoon of white pepper. Use less for a milder marinade.
+   - {15 ml} ground white pepper
    - {22.5 ml} oyster sauce
    - {22.5 ml} soy sauce
    - {7.5 ml} black soy sauce
-   - {15 ml} ground white pepper
    - {15 ml} water
 
 2. [−1:05] **Marinate the pork.** Add the pork to the bowl. Prick it all over with a fork so it takes in the marinade. Cover and refrigerate for 30 minutes.

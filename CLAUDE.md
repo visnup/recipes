@@ -14,7 +14,11 @@ bundles `style.css`, `recipe.js` and the diagrams. `pnpm dev` reloads on a Markd
   When the source weighs small amounts like yeast and salt, keep its grams. Scaled grams round to
   the half gram. A small amount without a source weight stays in ml. Otherwise give volumes in
   ml and L. Meat goes in lb.
-- A step's `- ` lines are its ingredients. They show beside the step.
+- A step's `- ` lines are its ingredients. They show beside the step. Order them so the step is
+  easy to follow and to measure, by judgement. Ingredients added at different times go in the
+  order the step uses them. Ones that go in together are grouped by how you measure them:
+  weighed ones heaviest first, then spoon measures from largest to smallest. Dry spoon measures
+  go before wet ones, so one spoon does all of them. Something to prep first (shave, chop) leads.
 - `[…]` right after the number is the step's timing, in the corner. Day-of times count back from
   serving (`−2:40`). Earlier steps use days (`1–3 days ahead`).
 - Wrap every quantity that scales in braces: `{15 ml} oil`, `{3} large onions`. Numbers outside

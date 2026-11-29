@@ -15,8 +15,8 @@ Crisp, toffee-like edges and a chewy center, with brown butter and hand-chopped 
 
 3. [1–3 days ahead] **Mix the dry ingredients.** Whisk the flour, baking soda, and salt together in a large bowl.
    - {280 g} all-purpose flour
-   - {3.75 ml} baking soda
    - {10 ml} Diamond Crystal kosher salt
+   - {3.75 ml} baking soda
 
 4. [1–3 days ahead] **Whip the eggs and sugar.** Put the granulated sugar, eggs, and vanilla in a stand mixer with the whisk. Whip on medium-high until pale brownish-yellow, and the mixture falls off the whisk in thick ribbons, about 5 minutes. Only the granulated sugar goes in now. Dissolving half the sugar gives the cookies a jump on caramelizing. The undissolved brown sugar keeps their texture uneven.
    - {140 g} granulated sugar

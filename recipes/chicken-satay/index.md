@@ -15,13 +15,13 @@ Thin, folded pieces of chicken on skewers, as in Thailand. Serve them with a pea
    - {1 lb} boneless, skinless chicken breast
 
 3. [1 day ahead] **Marinate overnight.** Mix the spices with the rest of the marinade ingredients. Shave or chop the palm sugar first if it's in a block. Use only a little turmeric. It's there for color. Toss the chicken in the marinade. Cover and refrigerate it overnight.
+   - {45 ml} palm sugar
    - {15 ml} chopped garlic
    - {15 ml} freshly grated ginger
+   - {120 ml} coconut milk
    - {30 ml} fish sauce
    - {15 ml} curry powder
    - Pinch of turmeric
-   - {120 ml} coconut milk
-   - {45 ml} palm sugar
 
 4. [1 day ahead] **Make the a jad.** Combine everything and let it stand overnight. For a same-day version, gently heat the vinegar and add the water. Let it cool, then pour it over the rest and serve right away.
    - {120 ml} white vinegar
@@ -36,14 +36,14 @@ Thin, folded pieces of chicken on skewers, as in Thailand. Serve them with a pea
 
 6. [−0:30] **Make the peanut sauce.** Grind or crush the peanuts to a fairly fine powder. Combine them with everything except the lime juice into a smooth sauce. If it's too thick, thin it with a little chicken stock. Add the lime juice a little at a time, tasting as you go, until it balances. Use massaman paste with chicken and red curry paste with beef or pork.
    - {115 g} roasted unsalted peanuts
-   - {4} cloves garlic, chopped
    - {30 g} chopped onion
-   - {22.5 ml} massaman or red curry paste
-   - {5 ml} fish sauce
+   - {4} cloves garlic, chopped
    - {120 ml} coconut milk
+   - {22.5 ml} massaman or red curry paste
    - {12.5 ml} palm sugar
-   - {30 ml} lime juice, to taste
+   - {5 ml} fish sauce
    - Chicken stock, to thin
+   - {30 ml} lime juice, to taste
 
 7. [−0:20] **Thread the skewers.** Fold each piece of chicken loosely in half and pierce through the fold, so it gathers loosely on the stick. Keep the leftover marinade for basting.
 

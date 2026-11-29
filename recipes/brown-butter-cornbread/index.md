@@ -14,8 +14,8 @@ Northern-style cornbread: lightly sweet, moist, with a crisp crust from the hot 
    - {140 g} fine yellow cornmeal
    - {140 g} all-purpose flour
    - {50 g} sugar
-   - {5 ml} Diamond Crystal kosher salt
    - {10 ml} baking powder
+   - {5 ml} Diamond Crystal kosher salt
    - {1.25 ml} baking soda
 
 3. [−1:05] **Mix the wet ingredients.** Whisk the eggs, sour cream, and buttermilk together in a second bowl.
