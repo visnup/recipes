@@ -49,8 +49,8 @@ Times count back from carving.
     - {2} bay leaves
 
 12. [−1:05] **Make the roux.** Melt the butter in a 2 L saucepan over medium-high heat. Whisk in the flour. Cook, stirring constantly, until golden, about 3 minutes.
-    - {45 ml} unsalted butter
-    - {60 ml} all-purpose flour
+    - {42 g} unsalted butter
+    - {35 g} all-purpose flour
 
 13. [−1:05] **Finish the gravy.** Whisking constantly, pour in the strained stock in a thin stream. Bring to a boil, then simmer until reduced to about {1 L}, about 20 minutes. Season with salt and pepper. Cover and keep warm.
     - Salt

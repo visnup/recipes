@@ -7,20 +7,20 @@ yield: 8 servings
 Northern-style cornbread: lightly sweet, moist, with a crisp crust from the hot skillet. Scaling changes the pan. A 12-inch skillet holds about 1.4×, and a thinner layer bakes in the short end of the time range.
 
 1. [−1:10] **Brown the butter in the skillet.** Put a rack in the center of the oven. Put the butter in a 10-inch cast-iron skillet and set it in the oven. Preheat to 425°F (220°C) with the skillet inside. Bake until the butter melts, foams, and the solids on the bottom turn deep amber and smell nutty, 10–20 minutes. Check it at 10 minutes. It goes from brown to burnt quickly.
-   - {105 ml} unsalted butter, plus more for serving
+   - {100 g} unsalted butter, plus more for serving
 
 2. [−1:05] **Mix the dry ingredients.** Whisk them together in a large bowl while the butter browns. If you're using a stone-ground or coarse cornmeal, see step 5.
-   - {240 ml} fine yellow cornmeal (~{140 g})
-   - {240 ml} all-purpose flour (~{140 g})
-   - {60 ml} sugar
+   - {140 g} fine yellow cornmeal
+   - {140 g} all-purpose flour
+   - {50 g} sugar
    - {5 ml} Diamond Crystal kosher salt
    - {10 ml} baking powder
    - {1.25 ml} baking soda
 
 3. [−1:05] **Mix the wet ingredients.** Whisk the eggs, sour cream, and buttermilk together in a second bowl.
    - {2} large eggs
-   - {180 ml} sour cream
-   - {120 ml} buttermilk
+   - {170 g} sour cream
+   - {115 g} buttermilk
 
 4. [−0:55] **Add the brown butter.** Pour the butter into a heatproof cup, scraping in the browned bits. Leave about {15 ml} in the skillet. Put the skillet back in the oven so it stays hot. Whisking constantly, drizzle the butter slowly into the wet ingredients.
 
