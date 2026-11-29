@@ -28,7 +28,7 @@ const num = (s) => {
 const step = (n, by) => Math.max(by, Math.round(n / by) * by);
 const dec = (n) => String(+n.toFixed(1));
 const metric = (n, small, big) =>
-  n >= 1000 ? `${dec(n / 1000)} ${big}` : `${step(n, n < 20 ? 2.5 : n < 100 ? 5 : 10)} ${small}`;
+  n >= 1000 ? `${dec(n / 1000)} ${big}` : `${step(n, n < 5 ? 0.25 : n < 20 ? 2.5 : n < 100 ? 5 : 10)} ${small}`;
 const count = (n) => {
   if (n >= 5) return String(Math.round(n));
   const q = step(n, n < 1 ? 0.25 : 0.5);
