@@ -9,8 +9,8 @@ Times count back from carving. They're for a 10.9 lb roast.
 
 1. [1+ day ahead] **Salt the roast.** Season it generously with salt and pepper on all sides. Refrigerate it uncovered on a rack. Salting at least a day ahead seasons it more deeply. It also dries the surface for better browning.
    - {10.9 lb} bone-in standing rib roast
-   - Kosher salt
-   - Black pepper
+   - Kosher salt, to taste
+   - Black pepper, to taste
 
 2. [−7:40] **Preheat the oven.** Set it to Convect Slow Roast, 12-hour setting, 190°F. That's the lowest this mode goes. Use it while the roast is cold to speed up the start.
 

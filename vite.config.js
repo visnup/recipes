@@ -26,7 +26,7 @@ function parse(md, slug) {
     if (!step) return;
     html.push(
       `<li><div class="body">${step.when ? `<span class="when">${inline(step.when)}</span>` : ""}${step.body.join("")}</div>` +
-        `<aside>${step.ing.length ? `<ul class="ing">${step.ing.map((i) => `<li>${inline(i)}</li>`).join("")}</ul>` : ""}</aside></li>`,
+        `<aside>${step.ing.length ? table(step.ing) : ""}</aside></li>`,
     );
     step = null;
   };
@@ -61,6 +61,17 @@ function parse(md, slug) {
   close();
   if (inSteps) html.push("</ol>");
   return { meta, html: html.join("\n"), ing: combine(ing) };
+}
+
+function table(ings) {
+  const row = (i) => {
+    const taste = i.match(/^([^{]*), to taste$/);
+    const [, q = "", name = i] = taste
+      ? [, "to taste", taste[1].toLowerCase()]
+      : (i.match(/^(\{[^}]+\})\s*(.*)$/) ?? i.match(/^(pinch) of (.*)$/i)?.map((s) => s.toLowerCase()) ?? []);
+    return `<tr><td>${inline(q)}</td><td>${inline(name)}</td></tr>`;
+  };
+  return `<table class="ing">${ings.map(row).join("")}</table>`;
 }
 
 /** Sums repeats of an ingredient in the same unit, matching on its name before any comma. */
@@ -120,7 +131,7 @@ function render(slug) {
     `<div class="bar">` +
     (amount ? `<label class="yield">Makes <input type="number" min="0" step="any" value="${amount}"> ${esc(unit)}</label>` : "") +
     `<span>Tap a step to mark it done.</span><button id="reset" type="button">Reset</button></div>`;
-  const all = `<details class="all"><summary>All ingredients</summary><ul class="ing">${ing.map((i) => `<li>${inline(i)}</li>`).join("")}</ul></details>`;
+  const all = `<details class="all"><summary>All ingredients</summary>${table(ing)}</details>`;
   return page(meta.title, html.replace("</h1>", `</h1>\n${bar}`).replace('<ol class="steps">', `${all}\n<ol class="steps">`));
 }
 

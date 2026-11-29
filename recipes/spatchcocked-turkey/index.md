@@ -31,7 +31,7 @@ Times count back from carving.
 
 8. [−2:00] **Prep the bird.** Don't rinse it. Pat it dry and rub it all over with {15 ml} oil. Season with pepper only. Tuck the wing tips behind the back. Set the bird on the rack so nothing hangs over the edges. Press the breastbone down once more.
    - {15 ml} vegetable oil
-   - Black pepper
+   - Black pepper, to taste
 
 9. [−2:00] **Insert the probes.** Push each probe in past its safety notch, with the ambient end outside the meat. Keep the tips off bone.
 
@@ -54,8 +54,8 @@ Times count back from carving.
     - {35 g} all-purpose flour
 
 13. [−1:05] **Finish the gravy.** Whisking constantly, pour in the strained stock in a thin stream. Bring to a boil, then simmer until reduced to about {1 L}, about 20 minutes. Season with salt and pepper. Cover and keep warm.
-    - Salt
-    - Black pepper
+    - Salt, to taste
+    - Black pepper, to taste
 
 14. [~−0:35] **Rest the turkey.** Move the rack with the turkey onto a clean baking sheet. Let it rest for 20 minutes.
 

@@ -9,8 +9,8 @@ Seared tenderloin rolled in mushroom duxelles, prosciutto, and foie gras, then b
 
 1. [−3:50] **Tie and season the beef.** Tie the tenderloin with butcher's twine at 1-inch intervals and trim the ends of the twine. Season it generously with salt and pepper.
    - {2 lb} center-cut beef tenderloin (Châteaubriand), trimmed of silverskin and fat
-   - Kosher salt
-   - Black pepper
+   - Kosher salt, to taste
+   - Black pepper, to taste
 
 2. [−3:45] **Sear it.** Heat the oil in a cast-iron or stainless skillet over high heat until smoking. Add the beef and cook without moving it until well browned, about 2 minutes. Keep turning and browning until every side is done, about 10 minutes total. Move it to a large plate.
    - {30 ml} vegetable oil
