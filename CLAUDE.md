@@ -24,6 +24,18 @@ bundles `style.css`, `recipe.js` and the diagrams. `pnpm dev` reloads on a Markd
 - An image on its own line becomes a figure. Diagrams sit beside `index.md` as SVG.
 - The last paragraph credits the source with links.
 
+## Doneness
+
+Cook to temperature, not time, especially meat. Visnu has Meater wireless probes (two Duos, four probes).
+
+- Anything thick enough to hold a probe gets one: roasts, whole birds, pork shoulder or neck,
+  thick steaks. Give the probe its own step before the cook. Say where it goes: which end,
+  the angle, how deep, and what bone to stay clear of. Add a diagram when placement is tricky.
+- Give the target the probe is set to. Pull on the Meater's remove-from-heat alert, which
+  accounts for carryover during the rest.
+- Keep the source's time as an estimate beside the target.
+- Thin things (skewers, cutlets) and baked goods get an instant-read check instead.
+
 ## Adapting
 
 Keep the source's method. Add the guidance it leaves out: what to look for, why a step matters,

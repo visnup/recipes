@@ -47,7 +47,7 @@ Thin, folded pieces of chicken on skewers, as in Thailand. Serve them with a pea
 
 7. [−0:20] **Thread the skewers.** Fold each piece of chicken loosely in half and pierce through the fold, so it gathers loosely on the stick. Keep the leftover marinade for basting.
 
-8. [−0:10] **Grill.** Cook over fairly high heat on a charcoal grill, gas grill, or under the broiler. Turn the skewers often and brush them generously with the leftover marinade. They take 5–10 minutes, depending on the heat.
+8. [−0:10] **Grill.** Cook over fairly high heat on a charcoal grill, gas grill, or under the broiler. Turn the skewers often and brush them generously with the leftover marinade. They're done when an instant-read thermometer in the thickest piece reads 165°F, about 5–10 minutes depending on the heat.
 
 9. [Serve] **Serve.** Put the skewers on a shared platter. Give each person a small bowl of peanut sauce and a small bowl of a jad. Spoon some peanut sauce over steamed jasmine rice.
    - Steamed jasmine rice
