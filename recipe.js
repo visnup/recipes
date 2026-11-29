@@ -5,16 +5,42 @@ try { done = JSON.parse(localStorage.getItem(KEY)) || []; } catch {}
 const save = () => {
   try { localStorage.setItem(KEY, JSON.stringify(steps.flatMap((s, i) => (s.classList.contains("done") ? [i] : [])))); } catch {}
 };
+const ANCHOR = `anchor:${location.pathname}`;
+const whens = steps.map((li) => li.querySelector(".when"));
+const minutes = whens.map((w) => {
+  const t = w?.textContent;
+  const m = t?.match(/^−(\d+):(\d\d)$/);
+  return m ? -(m[1] * 60 + +m[2]) : t === "Serve" ? 0 : null;
+});
+let anchor = null;
+try { anchor = JSON.parse(localStorage.getItem(ANCHOR)); } catch {}
+const clock = () => {
+  whens.forEach((w, i) => {
+    if (minutes[i] === null) return;
+    w.dataset.when ??= w.textContent;
+    w.title = w.dataset.when;
+    w.textContent = anchor
+      ? new Date(anchor.at + (minutes[i] - minutes[anchor.i]) * 60000).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })
+      : w.dataset.when;
+  });
+  try { anchor ? localStorage.setItem(ANCHOR, JSON.stringify(anchor)) : localStorage.removeItem(ANCHOR); } catch {}
+};
 steps.forEach((li, i) => {
   if (done.includes(i)) li.classList.add("done");
   li.addEventListener("click", (e) => {
     if (e.target.closest("a")) return;
-    li.classList.toggle("done");
+    const isDone = li.classList.toggle("done");
+    if (isDone && !anchor && minutes[i] !== null) anchor = { i, at: Date.now() };
+    if (!isDone && anchor?.i === i) anchor = null;
+    clock();
     save();
   });
 });
+clock();
 document.getElementById("reset")?.addEventListener("click", () => {
   steps.forEach((li) => li.classList.remove("done"));
+  anchor = null;
+  clock();
   try { localStorage.removeItem(KEY); } catch {}
 });
 
