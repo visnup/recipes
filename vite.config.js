@@ -112,9 +112,10 @@ function render(slug) {
       slugs().map((s) => ({ slug: s, ...parse(readFileSync(`recipes/${s}/index.md`, "utf8"), s).meta })),
       (r) => r.group,
     );
+    const [intro, outro] = parse(readFileSync("recipes/index.md", "utf8")).html.split(/(?=<h2>)/);
     return page(
       "Recipes",
-      `${parse(readFileSync("recipes/index.md", "utf8")).html}\n${Object.keys(groups)
+      `${intro}\n${Object.keys(groups)
         .sort()
         .map(
           (g) =>
@@ -122,7 +123,7 @@ function render(slug) {
               .map((r) => `<li><a href="/${r.slug}/">${esc(r.title)}</a></li>`)
               .join("\n")}\n</ul>`,
         )
-        .join("\n")}`,
+        .join("\n")}\n${outro}`,
     );
   }
   const { meta, html, ing } = parse(readFileSync(`recipes/${slug}/index.md`, "utf8"), slug);
