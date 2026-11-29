@@ -39,7 +39,10 @@ const count = (n) => {
 const format = (n, unit) => {
   const u = unit.toLowerCase();
   if (u === "ml" || u === "l") return metric(u === "l" ? n * 1000 : n, "ml", "L");
-  if (u === "g" || u === "kg") return metric(u === "kg" ? n * 1000 : n, "g", "kg");
+  if (u === "g" || u === "kg") {
+    const g = u === "kg" ? n * 1000 : n;
+    return g >= 1000 ? `${+(g / 1000).toFixed(2)} kg` : `${Math.max(1, Math.round(g))} g`;
+  }
   return unit ? `${dec(n)} ${unit}` : count(n);
 };
 
