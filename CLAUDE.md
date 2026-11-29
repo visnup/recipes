@@ -11,8 +11,9 @@ bundles `style.css`, `recipe.js` and the diagrams. `pnpm dev` reloads on a Markd
   then short sentences in the order you do them. Ingredients go in the step that first uses them.
   Give an ingredient in grams when its weight is known: from the source, or a standard
   conversion (butter at 14 g per tablespoon, sugar at 200 g per cup, flour at 140 g per cup).
-  Amounts under a tablespoon stay in ml. A kitchen scale can't weigh them reliably. Otherwise
-  give volumes in ml and L. Meat goes in lb.
+  When the source weighs small amounts like yeast and salt, keep its grams. Scaled grams round to
+  the half gram. A small amount without a source weight stays in ml. Otherwise give volumes in
+  ml and L. Meat goes in lb.
 - A step's `- ` lines are its ingredients. They show beside the step.
 - `[…]` right after the number is the step's timing, in the corner. Day-of times count back from
   serving (`−2:40`). Earlier steps use days (`1–3 days ahead`).
