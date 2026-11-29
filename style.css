@@ -14,15 +14,15 @@ main > p { color:var(--muted); max-width: 680px; }
 #reset { font: inherit; color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; cursor: pointer; }
 ol.steps { list-style:none; counter-reset:s; padding:0; margin:0; }
 ol.steps > li { counter-increment:s; display:grid; grid-template-columns: 1fr 230px; gap: 0 20px; margin-bottom: 10px; cursor:pointer; }
-.body { position:relative; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 14px 14px 52px; transition: opacity .15s; }
-.body::before { content:counter(s); position:absolute; left:14px; top:13px; width:26px; height:26px; border-radius:50%; background:var(--accent); color:var(--card); font-weight:600; font-size:.85rem; display:grid; place-items:center; }
+.body { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 14px 14px 52px; transition: opacity .15s; }
 .body p { margin: 0 0 8px; }
 .body p:last-child { margin-bottom: 0; }
 .body p:first-of-type > strong:first-child { display:block; margin-bottom:2px; }
+.body p:first-of-type > strong:first-child::before { content:counter(s); display:inline-grid; place-items:center; width:26px; height:26px; margin: 0 12px 0 -38px; border-radius:50%; background:var(--accent); color:var(--card); font-size:.85rem; }
 .when { float:right; margin-left:10px; font-size:.78rem; font-weight:600; color:var(--accent); font-variant-numeric: tabular-nums; }
 .q { font-variant-numeric: tabular-nums; }
 li.done .body, li.done aside { opacity:.45; }
-li.done .body::before { content:"✓"; }
+li.done .body p:first-of-type > strong:first-child::before { content:"✓"; }
 figure { margin: 12px 0 0; }
 figure img { display:block; width:100%; height:auto; border-radius:10px; }
 aside { padding-top: 12px; font-size: .88rem; }
