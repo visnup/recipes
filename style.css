@@ -28,6 +28,10 @@ figure img { display:block; width:100%; height:auto; border-radius:10px; }
 aside { padding-top: 12px; font-size: .88rem; }
 ul.ing { list-style:none; margin:0; padding:0 0 0 12px; border-left: 2px solid var(--accent); }
 ul.ing li { padding: 2px 0; }
+.all { margin: 0 0 20px; }
+.all summary { cursor: pointer; font-weight: 600; }
+.all ul { margin-top: 10px; columns: 2 18em; column-gap: 32px; }
+.all li { break-inside: avoid; }
 ul.index { padding-left: 1.2em; font-size: 1.1rem; }
 @media (max-width: 680px) {
   ol.steps > li { grid-template-columns: 1fr; }

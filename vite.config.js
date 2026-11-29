@@ -20,6 +20,7 @@ function parse(md, slug) {
   const [, front, body] = md.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/) ?? [, "", md];
   const meta = Object.fromEntries(front.split("\n").filter(Boolean).map((l) => l.split(/:\s*(.*)/).slice(0, 2)));
   const html = [];
+  const ing = [];
   let step = null;
   const close = () => {
     if (!step) return;
@@ -42,7 +43,7 @@ function parse(md, slug) {
       const text = [];
       const flush = () => text.length && step.body.push(`<p>${inline(text.splice(0).join(" "))}</p>`);
       for (const l of lines) {
-        if (l.startsWith("- ")) step.ing.push(l.slice(2));
+        if (l.startsWith("- ")) step.ing.push(l.slice(2)), ing.push(l.slice(2));
         else if (figure(l)) flush(), step.body.push(figure(l));
         else text.push(l);
       }
@@ -59,7 +60,20 @@ function parse(md, slug) {
   }
   close();
   if (inSteps) html.push("</ol>");
-  return { meta, html: html.join("\n") };
+  return { meta, html: html.join("\n"), ing: combine(ing) };
+}
+
+/** Sums repeats of an ingredient in the same unit, matching on its name before any comma. */
+function combine(ings) {
+  const all = new Map();
+  for (const i of ings) {
+    const m = i.match(/^\{([\d.]+)\s*([^}]*)\}\s*(.*)$/);
+    const key = m ? `${m[2]}|${m[3].split(/[,(]/)[0].trim().toLowerCase()}` : i.toLowerCase();
+    const prev = all.get(key);
+    if (!prev) all.set(key, m ? { n: +m[1], unit: m[2], rest: m[3] } : { text: i });
+    else if (m) prev.n += +m[1];
+  }
+  return [...all.values()].map((x) => x.text ?? `{${+x.n.toFixed(2)}${x.unit && ` ${x.unit}`}} ${x.rest}`);
 }
 
 const page = (title, body) => `<!doctype html>
@@ -100,13 +114,14 @@ function render(slug) {
         .join("\n")}`,
     );
   }
-  const { meta, html } = parse(readFileSync(`recipes/${slug}/index.md`, "utf8"), slug);
+  const { meta, html, ing } = parse(readFileSync(`recipes/${slug}/index.md`, "utf8"), slug);
   const [, amount, unit] = meta.yield?.match(/^([\d.]+)\s*(.*)$/) ?? [];
   const bar =
     `<div class="bar">` +
     (amount ? `<label class="yield">Makes <input type="number" min="0" step="any" value="${amount}"> ${esc(unit)}</label>` : "") +
     `<span>Tap a step to mark it done.</span><button id="reset" type="button">Reset</button></div>`;
-  return page(meta.title, html.replace("</h1>", `</h1>\n${bar}`));
+  const all = `<details class="all"><summary>All ingredients</summary><ul class="ing">${ing.map((i) => `<li>${inline(i)}</li>`).join("")}</ul></details>`;
+  return page(meta.title, html.replace("</h1>", `</h1>\n${bar}`).replace('<ol class="steps">', `${all}\n<ol class="steps">`));
 }
 
 const root = import.meta.dirname;
