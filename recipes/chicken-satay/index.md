@@ -3,9 +3,9 @@ yield: 4 servings
 group: Thai
 ---
 
-# Chicken Satay (Satay Gai)
+# Chicken Satay (Satay Gai, สะเต๊ะไก่)
 
-Thin, folded pieces of chicken on skewers, as in Thailand. Serve them with a peanut sauce (nam jim satay) and a quick cucumber relish (a jad). They taste best over charcoal.
+Thin, folded pieces of chicken on skewers, as in Thailand. Serve them with a peanut sauce (nam jim satay, น้ำจิ้มสะเต๊ะ) and a quick cucumber relish (a jad, อาจาด). They taste best over charcoal.
 
 1. [1 day ahead] **Toast the spices.** Toast the coriander and cumin seeds in a dry skillet over medium heat, shaking the pan, until fragrant, 1–2 minutes. Crush them in a mortar and pestle.
    - {5 ml} coriander seed

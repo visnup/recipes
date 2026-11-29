@@ -3,9 +3,9 @@ yield: 1.5 lb pork neck
 group: Thai
 ---
 
-# Thai Grilled Pork Neck (Kor Moo Yang)
+# Thai Grilled Pork Neck (Kor Moo Yang, คอหมูย่าง)
 
-Isan street food: pork neck roasted until smoky outside and soft inside. Pork neck has both lean meat and fat. Pork jowl, shoulder, or belly work too. Serve it with sticky rice, nam jim jaew, and raw vegetables.
+Isan street food: pork neck roasted until smoky outside and soft inside. Pork neck has both lean meat and fat. Pork jowl, shoulder, or belly work too. Serve it with sticky rice (khao niao, ข้าวเหนียว), nam jim jaew (น้ำจิ้มแจ่ว), and raw vegetables.
 
 1. [−1:05] **Mix the marinade.** Stir everything together in a large bowl. Nart uses a full tablespoon of white pepper. Use less for a milder marinade.
    - {22.5 ml} oyster sauce
