@@ -15,3 +15,5 @@ These are recipes I cook. I adapted each one from its source and rewrote it the 
 **Temperature over time.** I cook meat to temperature with a probe. Each roast gets a step on where the probe goes and what to set it to. The source's time stays as an estimate.
 
 **Guidance.** I keep the source's method. I add what it leaves out: what to look for, why a step matters, and what to do when timing slips. Tweaks from cooking it go into the steps.
+
+The recipes and this site are on GitHub: [visnup/recipes](https://github.com/visnup/recipes).
