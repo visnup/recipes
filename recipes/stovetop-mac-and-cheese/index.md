@@ -1,5 +1,6 @@
 ---
 yield: 2 servings
+group: Sides
 ---
 
 # Three-Ingredient Stovetop Mac and Cheese

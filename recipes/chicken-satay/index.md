@@ -1,5 +1,6 @@
 ---
 yield: 4 servings
+group: Thai
 ---
 
 # Chicken Satay (Satay Gai)

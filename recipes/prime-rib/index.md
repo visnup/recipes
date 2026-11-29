@@ -1,5 +1,6 @@
 ---
 yield: 10.9 lb roast
+group: Roasts
 ---
 
 # Reverse-Seared Prime Rib

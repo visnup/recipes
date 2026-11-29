@@ -85,13 +85,24 @@ ${body}
 const slugs = () => readdirSync("recipes").filter((s) => existsSync(`recipes/${s}/index.md`)).sort();
 
 function render(slug) {
-  if (!slug)
+  if (!slug) {
+    const groups = Object.groupBy(
+      slugs().map((s) => ({ slug: s, ...parse(readFileSync(`recipes/${s}/index.md`, "utf8"), s).meta })),
+      (r) => r.group,
+    );
     return page(
       "Recipes",
-      `<h1>Recipes</h1>\n<ul class="index">\n${slugs()
-        .map((s) => `<li><a href="/${s}/">${esc(parse(readFileSync(`recipes/${s}/index.md`, "utf8"), s).meta.title)}</a></li>`)
-        .join("\n")}\n</ul>`,
+      `<h1>Recipes</h1>\n${Object.keys(groups)
+        .sort()
+        .map(
+          (g) =>
+            `<h2>${esc(g)}</h2>\n<ul class="index">\n${groups[g]
+              .map((r) => `<li><a href="/${r.slug}/">${esc(r.title)}</a></li>`)
+              .join("\n")}\n</ul>`,
+        )
+        .join("\n")}`,
     );
+  }
   const { meta, html } = parse(readFileSync(`recipes/${slug}/index.md`, "utf8"), slug);
   const [, amount, unit] = meta.yield?.match(/^([\d.]+)\s*(.*)$/) ?? [];
   const bar =

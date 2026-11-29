@@ -1,5 +1,6 @@
 ---
 yield: 8 servings
+group: Sides
 ---
 
 # Brown Butter Cornbread

@@ -1,5 +1,6 @@
 ---
 yield: 10 lb turkey
+group: Roasts
 ---
 
 # Dry-Brined Spatchcocked Turkey with Gravy
