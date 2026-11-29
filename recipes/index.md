@@ -1,6 +1,6 @@
 # Recipes
 
-These are recipes I cook. I adapted each one from its source and rewrote it the way I like to follow it at the stove. Each recipe credits its source at the bottom. Here's what I change.
+These are recipes I cook. I adapted each one from its source and rewrote it the way I like to follow it. Each recipe credits its source at the bottom. Here's what I change.
 
 **Steps you can follow mid-cook.** Each step opens with what to do, in bold. Its ingredients sit beside it, in the order you measure them. Tap a step to mark it done.
 
