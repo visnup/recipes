@@ -114,7 +114,7 @@ function render(slug) {
     );
     return page(
       "Recipes",
-      `<h1>Recipes</h1>\n${Object.keys(groups)
+      `${parse(readFileSync("recipes/index.md", "utf8")).html}\n${Object.keys(groups)
         .sort()
         .map(
           (g) =>

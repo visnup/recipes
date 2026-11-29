@@ -2,7 +2,8 @@
 
 Recipes adapted from their sources, written the way Visnu follows them while cooking. A Vite
 site. The plugin in `vite.config.js` renders each `recipes/<slug>/index.md` as the page at
-`/<slug>/`, and renders the index at `/`. `pnpm build` makes one HTML entry per recipe, so Vite
+`/<slug>/`, and renders the index at `/`. `recipes/index.md` is the index's introduction for strangers, so
+keep it in step with the rules below. `pnpm build` makes one HTML entry per recipe, so Vite
 bundles `style.css`, `recipe.js` and the diagrams. `pnpm dev` reloads on a Markdown edit.
 
 ## Writing a recipe
