@@ -1,0 +1,27 @@
+# recipes
+
+Recipes adapted from their sources, written the way Visnu follows them while cooking. A Vite
+site. The plugin in `vite.config.js` renders each `recipes/<slug>/index.md` as the page at
+`/<slug>/`, and renders the index at `/`. `pnpm build` makes one HTML entry per recipe, so Vite
+bundles `style.css`, `recipe.js` and the diagrams. `pnpm dev` reloads on a Markdown edit.
+
+## Writing a recipe
+
+- One step per numbered item. Each step opens with a bold imperative ("**Salt the bird.**"),
+  then short sentences in the order you do them. Ingredients go in the step that first uses them.
+  Give volumes in ml and L, and weights in lb.
+- A step's `- ` lines are its ingredients. They show beside the step.
+- `[…]` right after the number is the step's timing, in the corner. Day-of times count back from
+  serving (`−2:40`). Earlier steps use days (`1–3 days ahead`).
+- Wrap every quantity that scales in braces: `{15 ml} oil`, `{3} large onions`. Numbers outside
+  braces never change: temperatures, times, pan sizes.
+- `yield:` in the frontmatter is the base amount and its unit (`10 lb turkey`, `4 servings`). The
+  page's input scales every braced quantity by the ratio, and keeps it in `?yield=`.
+- An image on its own line becomes a figure. Diagrams sit beside `index.md` as SVG.
+- The last paragraph credits the source with links.
+
+## Adapting
+
+Keep the source's method. Add the guidance it leaves out: what to look for, why a step matters,
+how to place a probe, what to do when timing slips. Tweaks from cooking it go straight into the
+steps.
