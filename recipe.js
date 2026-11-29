@@ -41,7 +41,7 @@ const format = (n, unit) => {
   if (u === "ml" || u === "l") return metric(u === "l" ? n * 1000 : n, "ml", "L");
   if (u === "g" || u === "kg") {
     const g = u === "kg" ? n * 1000 : n;
-    return g >= 1000 ? `${+(g / 1000).toFixed(2)} kg` : `${Math.max(1, Math.round(g))} g`;
+    return g >= 1000 ? `${+(g / 1000).toFixed(2)} kg` : `${step(g, 0.5)} g`;
   }
   return unit ? `${dec(n)} ${unit}` : count(n);
 };
