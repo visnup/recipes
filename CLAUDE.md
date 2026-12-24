@@ -26,6 +26,9 @@ bundles `style.css`, `recipe.js` and the diagrams. `pnpm dev` reloads on a Markd
   braces never change: temperatures, times, pan sizes.
 - `yield:` in the frontmatter is the base amount and its unit (`10 lb turkey`, `4 servings`). The
   page's input scales every braced quantity by the ratio, and keeps it in `?yield=`.
+- A sauce or side that stands on its own gets a `## ` section with its own steps, numbered from 1,
+  after the main recipe. Each run of steps gets its own "All ingredients" list. The yield scales
+  the whole page.
 - `group:` in the frontmatter is the recipe's heading on the index.
 - An image on its own line becomes a figure. Diagrams sit beside `index.md` as SVG.
 - The last paragraph credits the source with links.

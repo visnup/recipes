@@ -20,7 +20,7 @@ function parse(md, slug) {
   const [, front, body] = md.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/) ?? [, "", md];
   const meta = Object.fromEntries(front.split("\n").filter(Boolean).map((l) => l.split(/:\s*(.*)/).slice(0, 2)));
   const html = [];
-  const ing = [];
+  let ing = [];
   let step = null;
   const close = () => {
     if (!step) return;
@@ -31,6 +31,15 @@ function parse(md, slug) {
     step = null;
   };
   let inSteps = false;
+  const closeSteps = () => {
+    close();
+    if (!inSteps) return;
+    const all = `<details class="all"><summary>All ingredients</summary>${table(combine(ing))}</details>`;
+    html.splice(html.lastIndexOf('<ol class="steps">'), 0, all);
+    html.push("</ol>");
+    ing = [];
+    inSteps = false;
+  };
   for (const block of body.trim().split(/\n\s*\n/)) {
     const start = block.match(/^\d+\.\s+(?:\[([^\]]+)\](?!\()\s*)?/);
     if (start || (step && /^\s{2,}/.test(block))) {
@@ -50,17 +59,15 @@ function parse(md, slug) {
       flush();
       continue;
     }
-    close();
-    if (inSteps) html.push("</ol>"), (inSteps = false);
+    closeSteps();
     const h = block.match(/^(#{1,3})\s+(.*)/);
     if (h) {
       if (h[1] === "#") meta.title ??= h[2];
       html.push(`<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`);
     } else html.push(figure(block) ?? `<p>${inline(block.replace(/\n/g, " "))}</p>`);
   }
-  close();
-  if (inSteps) html.push("</ol>");
-  return { meta, html: html.join("\n"), ing: combine(ing) };
+  closeSteps();
+  return { meta, html: html.join("\n") };
 }
 
 function table(ings) {
@@ -126,14 +133,13 @@ function render(slug) {
         .join("\n")}\n${outro}`,
     );
   }
-  const { meta, html, ing } = parse(readFileSync(`recipes/${slug}/index.md`, "utf8"), slug);
+  const { meta, html } = parse(readFileSync(`recipes/${slug}/index.md`, "utf8"), slug);
   const [, amount, unit] = meta.yield?.match(/^([\d.]+)\s*(.*)$/) ?? [];
   const bar =
     `<div class="bar">` +
     (amount ? `<label class="yield">Makes <input type="number" min="0" step="any" value="${amount}"> ${esc(unit)}</label>` : "") +
     `<span>Tap a step to mark it done.</span><button id="reset" type="button">Reset</button></div>`;
-  const all = `<details class="all"><summary>All ingredients</summary>${table(ing)}</details>`;
-  return page(meta.title, html.replace("</h1>", `</h1>\n${bar}`).replace('<ol class="steps">', `${all}\n<ol class="steps">`));
+  return page(meta.title, html.replace("</h1>", `</h1>\n${bar}`));
 }
 
 const root = import.meta.dirname;
