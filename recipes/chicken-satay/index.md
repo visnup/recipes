@@ -7,7 +7,7 @@ group: Thai
 
 Thin, folded pieces of chicken on skewers, as in Thailand. Serve them with a peanut sauce (nam jim satay, น้ำจิ้มสะเต๊ะ) and a quick cucumber relish (a jad, อาจาด). Both have their own recipes below. Make the a jad a day ahead, when you marinate the chicken. The skewers taste best over charcoal.
 
-1. [1 day ahead] **Toast the spices.** Toast the coriander and cumin seeds in a dry skillet over medium heat, shaking the pan, until fragrant, 1–2 minutes. Crush them in a mortar and pestle.
+1. [1 day ahead] **Toast the spices.** Toast the coriander and cumin seeds in a dry skillet over medium heat, shaking the pan, until fragrant, 1–2 minutes. Grind them in a mortar and pestle to a fine, even powder. Check for whole cumin seeds before you stop. They don't soften in the marinade. They're unpleasant to bite into.
    - {5 ml} coriander seed
    - {5 ml} cumin seed
 
