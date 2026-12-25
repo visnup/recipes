@@ -138,6 +138,7 @@ function render(slug) {
   const bar =
     `<div class="bar">` +
     (amount ? `<label class="yield">Makes <input type="number" min="0" step="any" value="${amount}"> ${esc(unit)}</label>` : "") +
+    `<label id="awake" hidden><input type="checkbox" checked> Keep screen on</label>` +
     `<span>Tap a step to mark it done.</span><button id="reset" type="button">Reset</button></div>`;
   return page(meta.title, html.replace("</h1>", `</h1>\n${bar}`));
 }

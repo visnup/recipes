@@ -98,3 +98,25 @@ if (input) {
   input.addEventListener("input", scale);
   scale();
 }
+
+const awake = document.querySelector("#awake input");
+if (awake && navigator.wakeLock && matchMedia("(pointer: coarse)").matches) {
+  awake.parentElement.hidden = false;
+  try { awake.checked = localStorage.getItem("awake") !== "off"; } catch {}
+  let lock;
+  let queue = Promise.resolve();
+  const sync = () => {
+    queue = queue
+      .then(async () => {
+        if (!awake.checked) await lock?.release();
+        else if (!lock || lock.released) lock = await navigator.wakeLock.request();
+      })
+      .catch(() => {}); // hidden page, low battery
+  };
+  awake.addEventListener("change", () => {
+    try { awake.checked ? localStorage.removeItem("awake") : localStorage.setItem("awake", "off"); } catch {}
+  });
+  document.addEventListener("visibilitychange", sync); // the browser releases the lock when the page hides
+  document.addEventListener("click", sync);
+  sync();
+}
