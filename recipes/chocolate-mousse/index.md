@@ -14,15 +14,15 @@ Bittersweet and airy. The chocolate melts together with the cream, which keeps i
    - {198 g} dark chocolate, 70% cacao, chopped
    - {180 ml} heavy cream
 
-3. [−4:20] **Whisk in the yolks.** Let the chocolate cool until it's warm to the touch but not hot. Hot chocolate scrambles the yolks. Whisk in the yolks until well combined.
+3. [−4:20] **Whisk in the yolks.** Let the chocolate cool until it's warm to the touch but not hot. Hot chocolate scrambles the yolks. Whisk in the yolks by hand, in the chocolate's bowl, until well combined.
 
-4. [−4:15] **Whip the meringue.** Start this only once the yolks are in, because a meringue that waits starts to separate. Add the salt, espresso powder, and cream of tartar to the whites. Whisk on medium until they foam. Keep the mixer running and pour in the sugar in a slow, steady stream. Whisk until glossy with medium-stiff peaks, about 8 minutes. Stay on medium. Slower whipping makes smaller bubbles, and they hold up better to folding. A hand mixer works too.
+4. [−4:15] **Whip the meringue.** Start this only once the yolks are in, because a meringue that waits starts to separate. Add the salt, espresso powder, and cream of tartar to the whites in the stand mixer bowl. Fit the stand mixer with the whisk. Whisk on medium until they foam. Keep the mixer running and pour in the sugar in a slow, steady stream. Whisk until glossy with medium-stiff peaks, about 8 minutes. Stay on medium. Slower whipping makes smaller bubbles, and they hold up better to folding. A hand mixer works too.
    - {2.5 ml} Diamond Crystal kosher salt
    - {1.25 ml} espresso powder
    - {0.6 ml} cream of tartar
    - {50 g} granulated sugar
 
-5. [−4:05] **Fold.** Fold a quarter of the meringue into the chocolate until fully combined. This loosens the chocolate. Add the rest and fold gently, sweeping up the curve of the bowl and over the top, turning the bowl as you go. Stop when almost no white streaks remain.
+5. [−4:05] **Fold.** Fold a quarter of the meringue into the chocolate until fully combined. This loosens the chocolate. Add the rest and fold gently. Cut a silicone spatula straight down through the middle. Sweep it along the bottom and up the side toward you. Turn it over so the chocolate lands on top. Give the bowl a quarter turn and repeat. Go slowly, because stirring pops the bubbles that lift the mousse. Stop when almost no white streaks remain. Extra strokes make it loose and dense.
 
 6. [−4:00] **Fill and chill.** Divide the mousse among {8} 6-ounce ramekins or cups, or use one 2-quart baking dish. Cover with plastic wrap. Refrigerate until set, at least 4 hours and up to 5 days.
 
